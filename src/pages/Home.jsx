@@ -1,14 +1,25 @@
-import React from "react";
+import React, { useState } from "react";
 import Navbar from "../components/Navbar/Navbar";
+import Carusel from "../components/carusel/Carusel";
+import SmallCarusel from "../components/carusel/SmallCarusel";
 
 const Home = () => {
+  const [currentSlide, setCurrentSlide] = useState(0);
   return (
-    <div className="bg-[url('/Rectangle1.png')] h-screen object-cover bg-no-repeat w-screen">
-      <div className="w-full h-full bg-[#00000090]">
-        <header className="my-container ">
-          <Navbar />
-        </header>
-      </div>
+    <div>
+      <header className="my-container ">
+        <Navbar />
+      </header>
+      <main>
+        <Carusel
+          currentSlide={currentSlide}
+          setCurrentSlide={setCurrentSlide}
+        />
+        <SmallCarusel
+          currentSlide={currentSlide}
+          setCurrentSlide={setCurrentSlide}
+        />
+      </main>
     </div>
   );
 };

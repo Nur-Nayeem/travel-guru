@@ -8,7 +8,7 @@ import logoWhite from "../../assets/logo-white.png";
 const Navbar = () => {
   const [showSearch, setShowSearch] = useState(false);
   return (
-    <div className="flex justify-between items-center py-8 text-white">
+    <div className="flex justify-between items-center py-8 text-white relative z-50">
       <div className="flex items-center gap-1.5">
         <div className="dropdown">
           <div tabIndex={0} role="button" className="lg:hidden">
